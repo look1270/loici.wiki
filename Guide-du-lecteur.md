@@ -6,8 +6,17 @@ Ce guide explique comment lire le site [LoiCI](https://look1270.github.io/loici/
 
 La page d'accueil liste **tous les textes recensés**. En haut :
 
-- **Recherche** : tapez quelques mots du titre, un numéro de loi (`2019-870`) ou un numéro de dépôt.
+- **Recherche instantanée** : les résultats s'affichent pendant la saisie. Vous pouvez taper :
+  - des mots du titre (`budget`, `femme`) ;
+  - une **année** (`2019`) : début du parcours, dépôt, promulgation ou dernière étape ;
+  - un numéro de loi (`2019-870`) ou de dépôt ;
+  - le nom d'une **personnalité** : ministre porteur ou parlementaire (`Coulibaly`) ;
+  - ou les combiner (`budget 2027`), dans n'importe quel ordre.
+
   La recherche ignore les accents et les majuscules (« representation femme » trouve « représentation de la femme »).
+  Dès 3 lettres, les **personnalités correspondantes** sont proposées sous la barre de recherche.
+- **Tous les textes** : sans recherche ni filtre, la liste affiche l'ensemble des textes recensés ;
+  « Afficher tous les textes » efface la recherche.
 - **Filtres** : statut, type de texte, thème, législature, année. Ils se combinent.
 
 Chaque carte montre le titre officiel, le statut, le type et la date la plus récente connue.
@@ -63,9 +72,18 @@ Sorties possibles : **Rejeté** (`rejete`), **Retiré** (`retire`), **Déclaré 
 `/parlementaires` liste les députés et sénateurs recensés, avec leurs mandats (chambre, législature, circonscription,
 parti) et les textes qu'ils ont portés. Chaque mandat est lui aussi sourcé.
 
-## 7. Vérifier par soi-même
+## 7. Personnalités
+
+`/personnalites` liste les **ministres porteurs** et les **parlementaires** liés aux textes, classés par **nombre de textes
+portés** (rôle d'auteur ou de porteur au nom du Gouvernement), avec la liste de leurs textes et leur rôle
+(porteur, rapporteur, cosignataire). Tout est déduit des fiches : un ministre non renseigné n'est jamais deviné, et les
+nombres ne comptent que les textes recensés par LoiCI.
+
+## 8. Vérifier par soi-même
 
 Chaque source affiche deux liens : l'**original** et la **copie archivée** (Wayback Machine). Si un site officiel
 modifie ou supprime une page, l'archive garde la version consultée par LoiCI.
 
-Une erreur ? → [[Contribuer sans GitHub|Contribuer-sans-GitHub]].
+Une erreur ? Le bouton **« Signaler une erreur »** de chaque fiche ouvre un formulaire GitHub déjà rempli avec
+l'adresse et le titre de la fiche. Voir aussi la page [Contribuer](https://look1270.github.io/loici/contribuer) et
+[[Contribuer sans GitHub|Contribuer-sans-GitHub]].

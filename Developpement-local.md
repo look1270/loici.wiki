@@ -23,6 +23,8 @@ npm install          # lance aussi « nuxt prepare »
 | `npm test` | Tests TypeScript (schémas, contrôles croisés, recherche). |
 | `npm run verifier:types` | Vérification des types des scripts et schémas. |
 | `npx nuxt typecheck` | Vérification des types des pages. |
+| `npm run chercher -- <termes>` | Recherche dans `donnees/` (titre, année, numéro, ministre, parlementaire) ; sans terme, liste tous les textes. |
+| `npm run chercher -- --personnalites [nom]` | Personnalités et nombre de textes portés. Ajoutez `--json` pour une sortie JSON. |
 | `npm run api` | Génère seulement `public/api/v1/`. |
 | `npm run generate` | Construit le site statique dans `.output/public/`. |
 | `npm run preview` | Sert le site généré. |

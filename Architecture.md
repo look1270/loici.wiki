@@ -40,7 +40,11 @@ Sites officiels ──(robot quotidien)──▶ pull request ──(relecture h
   Une correction fusionnée est donc visible sans changer le code, et le HTML reste léger.
 - **Recherche et filtres** : entièrement côté client sur `textes.json` ([`app/utils/recherche.ts`](https://github.com/look1270/loici/blob/main/app/utils/recherche.ts)),
   insensibles aux accents.
-- **Pages** : `index.vue` (liste), `textes/[id].vue` (fiche), `parlementaires/index.vue` et `[id].vue`, `methodologie.vue`.
+- **Pages** : `index.vue` (liste), `textes/[id].vue` (fiche), `personnalites.vue`, `parlementaires/index.vue` et `[id].vue`,
+  `methodologie.vue`, `contribuer.vue`.
+- **Personnalités** : déduites de `textes.json` par [`app/utils/personnalites.ts`](https://github.com/look1270/loici/blob/main/app/utils/personnalites.ts)
+  (fonction pure, partagée avec le script `npm run chercher`).
+- **Liens GitHub** : adresse du dépôt dans `app/app.config.ts` (`depot`), formulaires pré-remplis par `app/utils/github.ts`.
 - **Composants principaux** : `BadgeStatut`, `ProgressionStatut`, `FriseEtapes`, `ResultatVote`, `HistoriqueRevisions`,
   `BlocActeurs`, `ListeSources`, `RefsSources`, `BoutonLirePlus`, `BadgeSourceNonOfficielle`, `Valeur` (affiche « Non renseigné »).
 - **Sobriété** : télémétrie désactivée, polices système, icônes Lucide intégrées au paquet (aucun appel à l'API Iconify).

@@ -21,6 +21,16 @@ Indiquez :
 Indiquez la fiche concernée (son adresse sur le site), ce qui est faux, et **la source qui montre la bonne information**.
 Une correction sans source ne peut pas être acceptée, même si elle paraît évidente : c'est la règle « zéro donnée sans source ».
 
+## Signaler un bug du site
+
+👉 [Ouvrir le formulaire « Signaler un bug »](https://github.com/look1270/loici/issues/new?template=signaler-bug.yml)
+
+Page qui ne s'affiche pas, recherche qui ne trouve rien, bouton inactif : indiquez la page, ce que vous avez fait,
+ce que vous avez vu, et votre appareil. Une capture d'écran aide beaucoup.
+
+> Raccourci : chaque fiche du site a un bouton **« Signaler une erreur »** qui pré-remplit le formulaire.
+> Tous les liens sont réunis sur la page [Contribuer](https://look1270.github.io/loici/contribuer).
+
 ## Ce qui se passe ensuite
 
 1. Un membre de l'équipe vérifie vos sources et les archive sur la Wayback Machine.

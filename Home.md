@@ -47,13 +47,16 @@ Détails : [[Principes et méthodologie|Principes-et-methodologie]].
 | Lancer le projet sur ma machine | [[Développement local|Developpement-local]] |
 | Comprendre les contrôles automatiques | [[Validation et CI|Validation-et-CI]] |
 | Publier ou administrer le site | [[Déploiement|Deploiement]] · [[Administration du dépôt|Administration-du-depot]] |
+| Voir les ministres et parlementaires et leurs textes | [Personnalités](https://look1270.github.io/loici/personnalites) |
+| Signaler une erreur ou un bug | [Contribuer](https://look1270.github.io/loici/contribuer) |
 | Une question | [[FAQ]] |
 
 ## État du projet
 
 - **P0 (fait)** : liste avec recherche et filtres, fiche texte (statut, parcours, votes, révisions, sources, « Lire plus »),
-  fiche parlementaire, méthodologie, CI de validation, robot de collecte, publication sur GitHub Pages.
-- **P1** : fiche parti, export CSV, bouton « Signaler une erreur » (issue pré-remplie), collecteur du Sénat, allègement des pages.
+  fiche parlementaire, méthodologie, CI de validation, robot de collecte, publication sur GitHub Pages,
+  recherche par année et par personnalité, page Personnalités, page Contribuer, bouton « Signaler une erreur ».
+- **P1** : fiche parti, export CSV, collecteur du Sénat, allègement des pages.
 - **P2** : flux RSS par texte et par thème, statistiques par législature, mode hors ligne (PWA).
 
 ## Licences
