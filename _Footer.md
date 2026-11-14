@@ -1,0 +1,1 @@
+LoiCI — code [MIT](https://github.com/look1270/loici/blob/main/LICENSE) · données [ODbL](https://github.com/look1270/loici/blob/main/donnees/LICENSE.md) · [site](https://look1270.github.io/loici/) · [signaler une erreur](https://github.com/look1270/loici/issues/new?template=signaler-erreur.yml)
