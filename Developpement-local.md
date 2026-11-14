@@ -25,6 +25,7 @@ npm install          # lance aussi « nuxt prepare »
 | `npx nuxt typecheck` | Vérification des types des pages. |
 | `npm run chercher -- <termes>` | Recherche dans `donnees/` (titre, année, numéro, ministre, parlementaire) ; sans terme, liste tous les textes. |
 | `npm run chercher -- --personnalites [nom]` | Personnalités et nombre de textes portés. Ajoutez `--json` pour une sortie JSON. |
+| `npm run importer -- <fichier.json>` | Transforme une extraction automatique externe en file de relecture dans `import/<nom>/` (`RELECTURE.md` + `candidats.json`). Rien n'est publié. |
 | `npm run api` | Génère seulement `public/api/v1/`. |
 | `npm run generate` | Construit le site statique dans `.output/public/`. |
 | `npm run preview` | Sert le site généré. |

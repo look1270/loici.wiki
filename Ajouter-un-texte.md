@@ -6,6 +6,10 @@ décrit dans [[Modèle de données|Modele-de-donnees]].
 > Vérifiez d'abord que le texte n'est pas déjà recensé : cherchez-le sur le [site](https://look1270.github.io/loici/) ou dans
 > [`donnees/textes/`](https://github.com/look1270/loici/tree/main/donnees/textes).
 
+> **Une file de relecture existe** : [`import/donnees_lois_ci/RELECTURE.md`](https://github.com/look1270/loici/blob/main/import/donnees_lois_ci/RELECTURE.md)
+> liste environ 80 textes repérés par une extraction automatique, à vérifier puis saisir. Choisissez-en un, suivez ce guide,
+> et cochez sa case dans la même pull request. Ne recopiez jamais un statut ou une date de la file sans le vérifier.
+
 ## Étape 1 — Trouver la source officielle
 
 Cherchez le texte sur le site de l'Assemblée nationale, du Sénat, du Gouvernement (communiqués du Conseil des ministres)
